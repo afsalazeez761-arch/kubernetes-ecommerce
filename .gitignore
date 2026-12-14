@@ -1,0 +1,2 @@
+# Never upload actual credentials
+secrets/db-secret.yaml
